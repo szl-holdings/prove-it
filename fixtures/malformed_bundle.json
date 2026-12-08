@@ -1,0 +1,31 @@
+{
+  "chain_digests": [
+    "95bceec71b4d793cf153aae45daa153955f6d9c96840a839cce68283184dcc4f"
+  ],
+  "demo_expected_verdict": "UNAVAILABLE",
+  "demo_label": "malformed",
+  "demo_note": "Payload is valid base64 of truncated JSON. Malformed is not forged; L0 must stop the run with UNAVAILABLE.",
+  "demo_receipt_status": "UNSIGNED",
+  "envelopes": [
+    {
+      "payload": "eyJfdHlwZSI6ICJodHRwczovL2luLXRvdG8uaW8vU3RhdGVtZW50L3YxIiwgInByZWRpY2F0ZSI6",
+      "payloadType": "application/vnd.in-toto+json",
+      "prev_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "signatures": []
+    }
+  ],
+  "evidence": {
+    "gate_exit_codes": "f3176ea4064dc47ccab85eb06a79460c0a07325bfdc3da7863dbd974031ee89b",
+    "report_digests": "fc02e677710ed3aad986a76c2447896d8f5fbd298034d0981efb47585c37a88e",
+    "thread_digest": "6cef342a83a5d2a1249f9c99d8e484b5443b588565d48f5b87d0c02a5473188e"
+  },
+  "obligations": [
+    "thread_digest",
+    "report_digests",
+    "gate_exit_codes"
+  ],
+  "sync": {
+    "remote_ack": null
+  },
+  "transcript_id": "0b8fc9f4dbe75619f1ce2db20ce415b9b143f586631f93b804b3934d037b8823"
+}

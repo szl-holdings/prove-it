@@ -1,0 +1,207 @@
+{
+  "site": "Prove It \u2014 static offline receipt verifier (modular split)",
+  "generated_by": "python3 hashlib (EXEC-SPLIT2 re-split: vcore -> vcore/vpre/vbind, vlegs -> vlegs/vlegs-l5/vlegs-l4; verification semantics unchanged)",
+  "generated_at": "2026-08-31T23:28:42.003261+00:00",
+  "per_file_cap_bytes": 7000,
+  "index_html_ceiling_bytes": 8192,
+  "load_order_note": "index.html references styles then scripts in this exact order; fixtures are fetched on demand.",
+  "deployed": [
+    {
+      "file": "index.html",
+      "bytes": 8191,
+      "sha256": "be3ac58fbd8ca080567e76e2d895f4172ae107eb5a2fc12fbcd51840d3b2a5b1"
+    },
+    {
+      "file": "style-core.css",
+      "bytes": 4257,
+      "sha256": "10603f99481c681e17a74c17e6368d1d5f431c61dcd201d26ecbeae414b06523"
+    },
+    {
+      "file": "style-components.css",
+      "bytes": 5162,
+      "sha256": "12ba0b52b221af52542c49a6aeca7dee342f0edb54be1251f59e5e5f9ec8354c"
+    },
+    {
+      "file": "vcore.js",
+      "bytes": 6307,
+      "sha256": "95d4659d2339403db8c1fd47ceaceceb632aee118d5235feb92525ee3d35951b"
+    },
+    {
+      "file": "vpre.js",
+      "bytes": 3912,
+      "sha256": "fa72b599a11b055ec6f5cfb008c1a5aa7d4feb2ad61f706abd0879b8eaf4bd1f"
+    },
+    {
+      "file": "vbind.js",
+      "bytes": 5127,
+      "sha256": "b2aecd44ee2b44e37616f6fcccdf8395d232e39f0aff22a068ce3a4e299fdab9"
+    },
+    {
+      "file": "vsig.js",
+      "bytes": 7042,
+      "sha256": "7aec2babe4824b78bc854546b6f0deee80f37cd9bc0ba819c67bdca286544782"
+    },
+    {
+      "file": "vlegs.js",
+      "bytes": 5145,
+      "sha256": "d0e56237c0a58c5fdfdfdb874016291ee50fd8766b757a1b6328dfd03959777a"
+    },
+    {
+      "file": "vlegs-l5.js",
+      "bytes": 3640,
+      "sha256": "dc5afe55512bdb19f18a0ee9726fad065b94420662416fb3582f1e58792c0c5f"
+    },
+    {
+      "file": "vlegs-l4.js",
+      "bytes": 6844,
+      "sha256": "856b4eee5537cc0e6c94135332ee38c9cfa2be4cb061a1f74cc61beb9f21c856"
+    },
+    {
+      "file": "vlesig.js",
+      "bytes": 6615,
+      "sha256": "a914add8d198b3379d42f55c1f8e62d56f5a82238289212845282ca533a065c6"
+    },
+    {
+      "file": "vstate.js",
+      "bytes": 3488,
+      "sha256": "6905c38fa6cb27f0cf50aaf760959a64187b9fe6c05a9c4a50e668d6165084e1"
+    },
+    {
+      "file": "verifier.js",
+      "bytes": 615,
+      "sha256": "ccfd2d0ea855a6aafef7ea50b3d053a19a8ddf8305058f6ac743afa4a4919696"
+    },
+    {
+      "file": "article12-core.js",
+      "bytes": 2464,
+      "sha256": "819f0af26cfc4680faf400f0907b757f78fc6bc683d806b0f25815be8b6dde03"
+    },
+    {
+      "file": "article12-profile.js",
+      "bytes": 6173,
+      "sha256": "e9aa60238530f8f57cc14e66ea9b145a1fe4dc6b75b69d2c76b76681c53bfb2a"
+    },
+    {
+      "file": "article12.js",
+      "bytes": 1390,
+      "sha256": "7dab0fe550f4928cdfe6700c5aaaa64a20b09cd9f1c1d2251598ff98351031f3"
+    },
+    {
+      "file": "app-core.js",
+      "bytes": 5400,
+      "sha256": "e191c709717fb0ab264bfd8335d6a038eadbd8428240297c0ef4fdaaee47fb49"
+    },
+    {
+      "file": "app-render.js",
+      "bytes": 6257,
+      "sha256": "6d0d9a6a8668f10d886ed771925cc0a1f7550f659c3e7f94fd2f2c8f97edec3d"
+    },
+    {
+      "file": "app-tour-steps-1.js",
+      "bytes": 4112,
+      "sha256": "8f37222700befe1203272e65f417444e86c4a0c693a2e040b7fb715a1a7d0f85"
+    },
+    {
+      "file": "app-tour-steps-2.js",
+      "bytes": 4397,
+      "sha256": "6e94ebc55ddf015743dc1e64fe02a6de6ed915beb5d51a9af83b6b71bfdd0c2f"
+    },
+    {
+      "file": "app-tour.js",
+      "bytes": 3160,
+      "sha256": "510b364cc488f0322d75ec7df1d1e9524dc7c21863a249b5bea1c7668aebf869"
+    },
+    {
+      "file": "app-sandbox.js",
+      "bytes": 4932,
+      "sha256": "818f4ee954c2bca8592fe401395f970cee64754ae587e75fd2ddc3146c9b6c23"
+    },
+    {
+      "file": "app-boot.js",
+      "bytes": 3787,
+      "sha256": "d0f39094ff71d62a36fe2937263762aa0ae82b4c0734743751de45e60b5dc023"
+    },
+    {
+      "file": "sw.js",
+      "bytes": 3968,
+      "sha256": "06a5ea0353da96fbff5b5e26c9701f616c4fc34b8fbcefa52e036ce7d36c5991"
+    },
+    {
+      "file": "fixtures/valid_bundle.json",
+      "bytes": 3949,
+      "sha256": "fecc14d41a1713af171e8feeeb29c6826cfc85811b437e96bdce4371dfad6bb5"
+    },
+    {
+      "file": "fixtures/tampered_bundle.json",
+      "bytes": 3922,
+      "sha256": "cdbe29314f0092760696c16cac225e50474b37112f1bd91947cad76f305a954c"
+    },
+    {
+      "file": "fixtures/missing_evidence_bundle.json",
+      "bytes": 3772,
+      "sha256": "7a59b03fc507e2fc9e69afbe1133646e1d77f3bef7ca0be69538aaf2eab2cc8c"
+    },
+    {
+      "file": "fixtures/malformed_bundle.json",
+      "bytes": 1135,
+      "sha256": "d652c1d0b81b7cd0bc12114460ed63c8d2742dadb96f6673fde868a9ace3c1ea"
+    }
+  ],
+  "tooling_and_reference_not_deployed": [
+    {
+      "file": "check_lexicon.py",
+      "bytes": 4367,
+      "sha256": "b997087764cf48472fd2c0b5e5ecff3fdb71001355b0d358d18a1434eaef63dd"
+    },
+    {
+      "file": "fixtures/gen_fixtures.py",
+      "bytes": 7150,
+      "sha256": "65a4995e8f9a72ec6d98489d7ebabc32fd48cdefbfe8d2456b42e159c9e2ef28"
+    },
+    {
+      "file": "fixtures/crosscheck_js.js",
+      "bytes": 3780,
+      "sha256": "225d5245ff1c0c1679c27bdae75ae3a7dda4837e4ca94a0be5b5ea2f1937066e"
+    },
+    {
+      "file": "fixtures/crosscheck_split.js",
+      "bytes": 6869,
+      "sha256": "1573ca2d0b49bcaacca80d79693693b3c4bd42a963e62001f5ed5db8822b4b73"
+    },
+    {
+      "file": "split_phase_b2.py",
+      "bytes": 10821,
+      "sha256": "ef3ca0b876dbfad0159aa6c529a7b7617db764f89d969d28fdc898591ea161a2"
+    },
+    {
+      "file": "split_phase_c.py",
+      "bytes": 15850,
+      "sha256": "552a32d2670596d2947bc29175954e009ee4a4bb63893aea9ceb0d7511168399"
+    },
+    {
+      "file": "split_phase_c2.py",
+      "bytes": 5282,
+      "sha256": "8a733cf94743ac2523f2b9d830c18dd381a65db7a9e103bb50346061cc6930a8"
+    },
+    {
+      "file": "split_phase_d.py",
+      "bytes": 7700,
+      "sha256": "009428666c173037fcff5d3ba3adfd3933db702b32fc9ff4c068dae57a212b71"
+    },
+    {
+      "file": "reference/index_monolith.html",
+      "bytes": 45896,
+      "sha256": "635d2ef4efb68af52030368df2b8b4d0087d22c683693159de6d5a3de87e7c74"
+    },
+    {
+      "file": "reference/verifier_monolith.js",
+      "bytes": 41241,
+      "sha256": "5519f84edfdaf33261e5cb47436a174d86bf0b43bbde5292e9b868c663cf22bb"
+    },
+    {
+      "file": "reference/article12_monolith.js",
+      "bytes": 7646,
+      "sha256": "64feaa8a2875d7c8729701842132a7e289737084034e7b0624913830133e9e2c"
+    }
+  ]
+}

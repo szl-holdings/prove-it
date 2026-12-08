@@ -1,0 +1,21 @@
+{
+  "schema": "szl.space-source-binding/v1",
+  "space": {
+    "id": "SZLHOLDINGS/prove-it",
+    "repository": "https://huggingface.co/spaces/SZLHOLDINGS/prove-it",
+    "repository_type": "space"
+  },
+  "canonical_source": {
+    "type": "hugging_face_space_repository",
+    "repository": "https://huggingface.co/spaces/SZLHOLDINGS/prove-it",
+    "revision": "4c43d85d03bd42828b93cf45adb274f7e5213ec5",
+    "status": "EXACT_OBSERVED"
+  },
+  "external_git_source": {
+    "repository": null,
+    "revision": null,
+    "status": "UNKNOWN"
+  },
+  "binding_scope": "The immutable revision identifies the public repository source tree observed immediately before this metadata-only binding change.",
+  "claim_boundary": "This source binding does not establish a build workflow, deployment completion, served-byte identity, durable persistence, security certification, or production readiness."
+}
