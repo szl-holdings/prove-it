@@ -2,10 +2,22 @@
 
 Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/prove-it](https://huggingface.co/spaces/SZLHOLDINGS/prove-it), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
 
+## Scope and data boundary
+
+Prove It verifies an a11oy receipt bundle entirely in the browser, with no account, no upload, and no server round-trip. A service worker counts every network request, and the stated counter is `0 network requests during verification`. The excerpt does not establish a non-clinical designation or patient-data/PHI restrictions; those properties are UNKNOWN.
+
 ## Run it
 
 - ```bash
 docker build -t prove-it . && docker run -p 7860:7860 prove-it
+## What this is NOT
+
+- It is not a server-side verification service.
+- It does not pass a bundle with missing evidence; the verdict is `INCOMPLETE`.
+- It does not classify an unreadable bundle as forged or as a security failure; the verdict is `UNAVAILABLE`.
+- It does not silently treat pending synchronization as synced; `PENDING_SYNC` remains visible.
+- Verification does not prove accuracy or performance; it proves integrity and origin.
+
 ```
 - Live instance: https://huggingface.co/spaces/SZLHOLDINGS/prove-it
 
