@@ -31,6 +31,11 @@ class DockerContract(unittest.TestCase):
             if dest == "/etc/nginx/conf.d/default.conf":
                 self.assertEqual(sources, ["default.conf"])
                 continue
+            if dest == "/docker-entrypoint.d/40-szl-build-info.sh":
+                # Runtime identity writer (szl.build-info/v1); not a public asset.
+                self.assertEqual(sources, ["40-szl-build-info.sh"])
+                self.assertTrue((ROOT / "40-szl-build-info.sh").is_file())
+                continue
             self.assertIn(dest, (WEB, WEB + "fixtures/"))
             for source in sources:
                 self.assertIn(source, expected)
