@@ -4,3 +4,8 @@ COPY index.html style-core.css style-components.css vcore.js vpre.js vbind.js vs
 COPY fixtures/valid_bundle.json fixtures/tampered_bundle.json fixtures/missing_evidence_bundle.json fixtures/malformed_bundle.json /usr/share/nginx/html/fixtures/
 EXPOSE 7860
 CMD ["nginx", "-g", "daemon off;"]
+
+# Runtime identity: GET /api/build-info (szl.build-info/v1), observed from SZL_GIT_SHA.
+ENV SZL_SERVICE_NAME=prove-it
+COPY 40-szl-build-info.sh /docker-entrypoint.d/40-szl-build-info.sh
+RUN chmod 0755 /docker-entrypoint.d/40-szl-build-info.sh
